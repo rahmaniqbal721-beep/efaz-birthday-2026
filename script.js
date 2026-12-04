@@ -190,6 +190,7 @@ document.addEventListener('DOMContentLoaded', function() {
         celebrationScreen.classList.remove('hidden');
         audio.play().catch(error => {
             console.error('Birthday song could not play:', error);
+            audio.controls = true;
         });
         startCelebration();
     }
