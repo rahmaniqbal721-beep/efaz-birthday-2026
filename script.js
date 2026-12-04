@@ -187,6 +187,7 @@ document.addEventListener('DOMContentLoaded', function() {
     function openCelebration() {
         console.log('Card tapped!');
         birthdayCard.classList.add('hidden');
+        celebrationScreen.classList.remove('hidden');
         startCelebration();
 
         if (audioLoaded) {
@@ -319,7 +320,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Check audio file existence
     checkAudioFile();
-    startCelebration();
 
     // Handle audio autoplay issues on mobile
     document.body.addEventListener('click', function() {

@@ -44,8 +44,8 @@ This is a beautiful, romantic birthday website that works perfectly on mobile (A
 
 ## ✨ How It Works
 
-1. **First Screen**: A birthday card with "Tap to Open" appears
-2. **Celebration Screen**: Shows countdown timer to 7th December 2024
+1. **First Screen**: A full-screen birthday card invites you to tap for a surprise
+2. **Celebration Screen**: Appears after tapping the card, with the song player, photos, and countdown
 3. **Photo Reveal**: Click on either of his photos → "Happy Birthday EFU Pakhi" appears with:
    - Animated heart forming in the background
    - White rose flowers blooming
