@@ -19,12 +19,12 @@ This is a beautiful, romantic birthday website that works perfectly on mobile (A
 
 ### Step 2: Add the Romantic Song
 
-1. Place a song file called **`love-stories.m4a`** in the repository root
+1. Keep **`love-stories.m4a`** and its **`love-stories.wav`** phone/browser fallback in the repository root
    - Suggested: "Love Stories" by Taylor Swift or similar romantic tune
    - Format: MP3 (most compatible)
 
 **Song Requirements:**
-- Format: MP3 (preferred) or MP4 (video with audio)
+- Keep the bundled M4A/AAC song and WAV fallback together in the repository root
 - Keep file size reasonable (<10MB for web)
 
 ## 🚀 How to Use
