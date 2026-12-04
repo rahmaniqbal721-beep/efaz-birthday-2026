@@ -186,15 +186,13 @@ document.addEventListener('DOMContentLoaded', function() {
     // Open celebration screen
     function openCelebration() {
         console.log('Card tapped!');
+        audio.play().catch(error => {
+            console.error('Birthday song could not play:', error);
+        });
+
         birthdayCard.classList.add('hidden');
         celebrationScreen.classList.remove('hidden');
         startCelebration();
-
-        if (audioLoaded) {
-            audio.play().catch(error => {
-                console.error('Birthday song could not play:', error);
-            });
-        }
     }
 
     function startCelebration() {
