@@ -59,7 +59,7 @@ This is a beautiful, romantic birthday website that works perfectly on mobile (A
 - ✅ Black background romantic theme
 - ✅ Heart animation effect
 - ✅ Flower/rose decorations
-- ✅ Audio playback with an on-page player (tap play; browsers may block autoplay)
+- ✅ Birthday song starts automatically when the card is tapped (browser audio policies may apply)
 - ✅ Mobile-responsive design
 
 ## 🎯 To Edit Text or Colors
