@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Efu Pakhi</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Audio - Love Story Tune (synthesized or MP3) -->
+    <audio id="birthdaySong" preload="auto" loop>
+        <source src="assets/love-stories.m4a" type="audio/mp4">
+    </audio>
+
+    <!-- Initial Birthday Card Screen -->
+    <div id="birthdayCard" class="birthday-card">
+        <div class="card-box">
+            <div class="card-decoration">🧸 🐱 ✨</div>
+            <h1 class="card-name">EFAZ REHMAN</h1>
+            <p class="card-prompt">Tap for surprise</p>
+            <div class="card-icon">💌</div>
+        </div>
+    </div>
+
+    <!-- Celebration Screen (Appears after tapping card) -->
+    <div id="celebrationScreen" class="celebration-screen hidden">
+        <!-- Big Heart Formation Container -->
+        <div class="big-heart-container" id="bigHeartContainer">
+            <div class="heart-pulse-glow"></div>
+        </div>
+
+        <!-- Timer Section -->
+        <div class="timer-section">
+            <div class="time-display">
+                <div class="time-value" id="days">00</div>
+                <div class="time-label">Days</div>
+            </div>
+            <div class="time-display">
+                <div class="time-value" id="hours">00</div>
+                <div class="time-label">Hours</div>
+            </div>
+            <div class="time-display">
+                <div class="time-value" id="minutes">00</div>
+                <div class="time-label">Minutes</div>
+            </div>
+            <div class="time-display">
+                <div class="time-value" id="seconds">00</div>
+                <div class="time-label">Seconds</div>
+            </div>
+        </div>
+
+        <!-- Photos Section (Larger photos of Efaz) -->
+        <div class="photos-section">
+            <div class="photo-card" id="photoBtn1">
+                <img src="assets/photo1.jpg" alt="Efaz Rehman" class="photo-img">
+                <div class="photo-hint">Tap Photo 🤍</div>
+            </div>
+            <div class="photo-card" id="photoBtn2">
+                <img src="assets/photo2.jpg" alt="Efaz Rehman" class="photo-img">
+                <div class="photo-hint">Tap Photo 🤍</div>
+            </div>
+        </div>
+
+        <!-- Birthday Message & Shairy Display -->
+        <div id="birthdayMessage" class="birthday-message hidden">
+            <h1 class="happy-birthday-title">
+                <span class="efu-name">EFU Pakhi</span>
+                <span class="hb-text">HAPPY BIRTHDAY</span>
+            </h1>
+
+            <div class="white-roses-row">
+                <span class="rose-item">🤍🌹</span>
+                <span class="rose-item">🤍🌹</span>
+                <span class="rose-item">🤍🌹</span>
+            </div>
+
+            <!-- Romantic Shairy Box -->
+            <div class="shairy-box">
+                <p>Apke aankhon👀 mein khud ko khona chahta hoon,🤗</p>
+                <p>Apke saath har🩶 ek lamha jeena chahta hoon.</p>
+                <br>
+                <p>Apki har khushi 🥹ka hissa banna chahta hoon,</p>
+                <p>Apka zindagi ka sabse khaas kissa ✨banna chahta hoon.</p>
+                <br>
+                <p>Apka sabse pasandeeda🥺 insaan banna chahta hoon,</p>
+                <p>Apki har dua🤲🏻 mein apna naam🥀 sunna chahta hoon.</p>
+                <br>
+                <p>Magar afsos, meri har😫 khwahish adhoori reh jaati hai,</p>
+                <p>Ap meri nahi, phir bhi har dhadkan❤️‍🩹 aap tak hi jaati hai.</p>
+                <br>
+                <p>Main apka banna 💖chahta hoon, ye baat aaj bhi sach hai...</p>
+                <br>
+                <p><strong>Ap chahe mera na ho😊, magar 🫶🏻mai to apka hogaya.💐</strong></p>
+            </div>
+
+            <!-- Emotional Birthday Wish -->
+            <div class="birthday-wish">
+                <p>Happy Birthday, my Efu Pakhi ❤️</p>
+                <p>My love, today is not just any day — it's the day the world became more beautiful because you were born.</p>
+                <p>You are my calm in every storm, my smile in every tear, and my home wherever I go.</p>
+                <p>Every moment with you feels like a dream I never want to wake up from.</p>
+                <p>I may not be yours in name, but my heart beats only for you — today, tomorrow, and always.</p>
+                <p>May this year bring you all the happiness you deserve, and may you always know how deeply you are loved.</p>
+                <p><strong>Happy Birthday, my love. You are my forever. 💖</strong></p>
+            </div>
+
+            <div class="cute-decorations">
+                <span>🐱🐾</span>
+                <span>🧸✨</span>
+                <span>💖🤍</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating hearts canvas background -->
+    <canvas id="heartCanvas"></canvas>
+</body>
+</html>
