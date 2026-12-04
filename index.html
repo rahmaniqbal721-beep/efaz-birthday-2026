@@ -9,11 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Background Audio - Love Story Tune (synthesized or MP3) -->
-    <audio id="birthdaySong" preload="auto" loop>
-        <source src="love-stories.m4a" type="audio/mp4">
-    </audio>
-
     <!-- Initial Birthday Card Screen -->
     <div id="birthdayCard" class="birthday-card">
         <div class="card-box">
@@ -24,8 +19,28 @@
         </div>
     </div>
 
-    <!-- Celebration Screen (Appears after tapping card) -->
-    <div id="celebrationScreen" class="celebration-screen hidden">
+    <!-- Celebration Screen -->
+    <div id="celebrationScreen" class="celebration-screen">
+        <div class="audio-player">
+            <span class="audio-label">Birthday song</span>
+            <audio id="birthdaySong" controls preload="metadata" loop aria-label="Birthday song">
+                <source src="love-stories.m4a" type="audio/mp4">
+                Your browser does not support audio playback.
+            </audio>
+        </div>
+
+        <!-- Photos Section (Larger photos of Efaz) -->
+        <div class="photos-section">
+            <div class="photo-card" id="photoBtn1">
+                <img src="photo1.jpg" alt="Efaz Rehman" class="photo-img">
+                <div class="photo-hint">Tap Photo 🤍</div>
+            </div>
+            <div class="photo-card" id="photoBtn2">
+                <img src="photo2.jpg" alt="Efaz Rehman" class="photo-img">
+                <div class="photo-hint">Tap Photo 🤍</div>
+            </div>
+        </div>
+
         <!-- Big Heart Formation Container -->
         <div class="big-heart-container" id="bigHeartContainer">
             <div class="heart-pulse-glow"></div>
@@ -48,18 +63,6 @@
             <div class="time-display">
                 <div class="time-value" id="seconds">00</div>
                 <div class="time-label">Seconds</div>
-            </div>
-        </div>
-
-        <!-- Photos Section (Larger photos of Efaz) -->
-        <div class="photos-section">
-            <div class="photo-card" id="photoBtn1">
-                <img src="photo1.jpg" alt="Efaz Rehman" class="photo-img">
-                <div class="photo-hint">Tap Photo 🤍</div>
-            </div>
-            <div class="photo-card" id="photoBtn2">
-                <img src="photo2.jpg" alt="Efaz Rehman" class="photo-img">
-                <div class="photo-hint">Tap Photo 🤍</div>
             </div>
         </div>
 
