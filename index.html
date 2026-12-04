@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy Birthday Efu Pakhi</title>
-    <link rel="stylesheet" href="styles.css?v=birthday-song-20261204">
-    <script defer src="script.js?v=birthday-song-20261204"></script>
+    <link rel="stylesheet" href="styles.css?v=phone-audio-20261204">
+    <script defer src="script.js?v=phone-audio-20261204"></script>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -19,12 +19,13 @@
         </div>
     </div>
 
+    <audio id="birthdaySong" preload="auto" loop aria-label="Birthday song">
+        <source src="love-stories.m4a" type="audio/mp4">
+        <source src="love-stories.wav" type="audio/wav">
+    </audio>
+
     <!-- Celebration Screen -->
     <div id="celebrationScreen" class="celebration-screen hidden">
-        <audio id="birthdaySong" preload="auto" loop aria-label="Birthday song">
-            <source src="love-stories.m4a" type="audio/mp4">
-        </audio>
-
         <!-- Photos Section (Larger photos of Efaz) -->
         <div class="photos-section">
             <div class="photo-card" id="photoBtn1">
