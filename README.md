@@ -6,11 +6,11 @@ This is a beautiful, romantic birthday website that works perfectly on mobile (A
 
 ### Step 1: Add Photos of Efaz Rehman
 
-1. Navigate to the `assets` folder in your project directory
+1. Place the photos in the repository root, next to `index.html`
 2. Replace the placeholder images:
    - Rename your first photo to **`photo1.jpg`**
    - Rename your second photo to **`photo2.jpg`**
-   - Place both in the `assets` folder
+   - Save both files in the repository root
 
 **Photo Requirements:**
 - Format: JPG or PNG
@@ -19,7 +19,7 @@ This is a beautiful, romantic birthday website that works perfectly on mobile (A
 
 ### Step 2: Add the Romantic Song
 
-1. Place a song file called **`love-stories.mp3`** in the `assets` folder
+1. Place a song file called **`love-stories.m4a`** in the repository root
    - Suggested: "Love Stories" by Taylor Swift or similar romantic tune
    - Format: MP3 (most compatible)
 
@@ -59,7 +59,7 @@ This is a beautiful, romantic birthday website that works perfectly on mobile (A
 - ✅ Black background romantic theme
 - ✅ Heart animation effect
 - ✅ Flower/rose decorations
-- ✅ Audio playback (autoplays when card opens)
+- ✅ Audio playback with an on-page player (tap play; browsers may block autoplay)
 - ✅ Mobile-responsive design
 
 ## 🎯 To Edit Text or Colors

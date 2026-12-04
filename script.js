@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let hearts = [];
     let audioContext = null;
     let audioLoaded = false;
+    let celebrationStarted = false;
 
     // Calculate target date: December 7th of next year (Bangladesh Standard Time GMT+6)
     const now = new Date();
@@ -186,14 +187,21 @@ document.addEventListener('DOMContentLoaded', function() {
     function openCelebration() {
         console.log('Card tapped!');
         birthdayCard.classList.add('hidden');
-        celebrationScreen.classList.remove('hidden');
+        startCelebration();
 
-        // Check if audio can play
-        if (!audioLoaded) {
-            console.error('Audio not loaded properly. Please check your assets folder.');
-            // Still proceed with visual celebration
+        if (audioLoaded) {
+            audio.play().catch(error => {
+                console.error('Birthday song could not play:', error);
+            });
+        }
+    }
+
+    function startCelebration() {
+        if (celebrationStarted) {
+            return;
         }
 
+        celebrationStarted = true;
         // Start countdown timer
         updateCountdown();
         setInterval(updateCountdown, 1000);
@@ -311,6 +319,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Check audio file existence
     checkAudioFile();
+    startCelebration();
 
     // Handle audio autoplay issues on mobile
     document.body.addEventListener('click', function() {
