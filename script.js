@@ -185,12 +185,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Open celebration screen
     function openCelebration() {
+        if (celebrationStarted) {
+            return;
+        }
+
         console.log('Card tapped!');
         birthdayCard.classList.add('hidden');
         celebrationScreen.classList.remove('hidden');
         audio.play().catch(error => {
             console.error('Birthday song could not play:', error);
-            audio.controls = true;
         });
         startCelebration();
     }
@@ -289,7 +292,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Event Listeners
     birthdayCard.addEventListener('click', openCelebration);
-    birthdayCard.addEventListener('touchstart', openCelebration);
+    birthdayCard.addEventListener('touchend', openCelebration, { passive: true });
 
     // Photo button click handlers
     if (photoBtn1) {
